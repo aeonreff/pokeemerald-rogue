@@ -814,7 +814,7 @@ $(MID_SUBDIR)/mus_hg_victory_frontier_brain.s: %.s: %.mid
 	$(MID) $< $@ -E -R0 -G229 -V097
 
 $(MID_SUBDIR)/mus_hg_vs_rival.s: %.s: %.mid
-	$(MID) $< $@ -E -R0 -G229 -V084
+	$(MID) $< $@ -E -R0 -G300 -V084
 
 $(MID_SUBDIR)/mus_hg_vs_rocket.s: %.s: %.mid
 	$(MID) $< $@ -E -R0 -G229 -V102
