@@ -1,7 +1,7 @@
 .align 2
-voicegroup300:: @ MUS_BW_VS_RIVAL - Voicegroup de prueba rival bw
+voicegroup300:: @ MUS_BW_VS_RIVAL - Voicegroup de prueba
 @ 82 entradas: programas MIDI 0-81.
-@ Los programas no usados quedan con Accordion provisional.
+@ Los programas no usados quedan con square provisional.
 @ Programa 16 se asigna al kit de percusion porque aparece en canal MIDI 10.
 @ Programa 31 usa una guitarra DPPt como aproximacion; revisar auditivamente.
 
@@ -27,7 +27,7 @@ voicegroup300:: @ MUS_BW_VS_RIVAL - Voicegroup de prueba rival bw
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 19 - prueba (Accordion)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 20 - prueba (Accordion)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 21 - Accordion
-    voice_directsound 60, 0, DirectSoundWaveData_dp_harmonica_c3_16, 114, 246, 191, 178	@ Programa 22 - Harmonica
+    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 22 - Accordion
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 23 - prueba (Accordion)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 24 - prueba (Accordion)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 25 - prueba (Accordion)
@@ -36,7 +36,7 @@ voicegroup300:: @ MUS_BW_VS_RIVAL - Voicegroup de prueba rival bw
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 28 - prueba (Accordion)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 29 - prueba (Accordion)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 30 - prueba (Accordion)
-    voice_directsound 60, 0, DirectSoundWaveData_dp_eternaguitar36, 255, 254, 159, 208	@ Programa 31 - Guitar Harmonics (provisional)
+    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 31 - Accordion
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 32 - prueba (Accordion)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 33 - prueba (Accordion)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 34 - prueba (Accordion)
