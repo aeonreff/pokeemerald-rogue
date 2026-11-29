@@ -203,12 +203,42 @@
         
         "kalos_boss":
         {
+            "encounter": "MUS_DP_ENCOUNTER_INTENSE",
+            "battle": "MUS_XY_VS_RIVAL",
+            "victory": "MUS_VICTORY_GYM_LEADER",
             "conditional_redirects":
             [
                 {
-                    "music_player": "johto_boss"
+                    "trainer_class": "RIVAL",
+                    "music_player": "kalos_rival"
+                },
+                {
+                    "trainer_class": "ELITE_FOUR",
+                    "music_player": "kalos_elite"
+                },
+                {
+                    "trainer_class": "CHAMPION",
+                    "music_player": "kalos_champion"
                 }
             ]
+        },
+        "kalos_elite":
+        {
+            "encounter": "MUS_RG_ENCOUNTER_GYM_LEADER",
+            "battle": "MUS_XY_VS_ELITE_FOUR",
+            "victory": "MUS_VICTORY_LEAGUE"
+        },
+        "kalos_champion":
+        {
+            "encounter": "MUS_ENCOUNTER_CHAMPION",
+            "battle": "MUS_XY_VS_CHAMPION",
+            "victory": "MUS_VICTORY_LEAGUE"
+        },
+        "kalos_rival":
+        {
+            "encounter": "MUS_DP_ENCOUNTER_ACE_TRAINER",
+            "battle": "MUS_XY_VS_RIVAL",
+            "victory": "MUS_VICTORY_TRAINER"
         },
         "alola_boss":
         {
