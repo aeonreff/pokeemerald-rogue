@@ -1,5 +1,5 @@
 .align 2
-voicegroup300:: @ MUS_BW_VS_WILD and Trainer- Voicegroup
+voicegroup300:: @ MUS_BW_VS_WILD and Trainer y demas- Voicegroup
 @ 128 entradas: programas MIDI 0-127.
 @ Los programas no usados quedan con square provisional.
 @ Programa 0 se asigna al kit de percusion porque la MIDI usa canal 10 con programa 0.
@@ -18,7 +18,7 @@ voicegroup300:: @ MUS_BW_VS_WILD and Trainer- Voicegroup
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 8 - sin uso en esta MIDI (square provisional)
     voice_directsound 60, 0, DirectSoundWaveData_dp_glocken_c6_16, 255, 64, 255, 197	@ Programa 9 - Glockenspiel    
 	voice_keysplit voicegroup242, KeySplitTable36	@ Programa 10 - glockenspiel - uso en e4 (square provisional)
-    voice_keysplit voicegroup200, KeySplitTable11	@ Programa 11 - Vibraphone rival
+    voice_keysplit voicegroup200, KeySplitTable11	@ Programa 11 - Vibraphone rival and alolatrainer
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 12 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 13 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 14 - sin uso en esta MIDI (square provisional)
@@ -64,8 +64,8 @@ voicegroup300:: @ MUS_BW_VS_WILD and Trainer- Voicegroup
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 54 - sin uso en esta MIDI (square provisional)
 	voice_keysplit voicegroup269, KeySplitTable55	@ Programa 55 - orchestra hit - uso en e4 (Trumpet provisional)
     voice_keysplit voicegroup219, KeySplitTable29	@ Programa 56 - Trumpet, alguno de estos funciona
-    voice_keysplit voicegroup207, KeySplitTable29	@ Programa 57 - sin uso en esta MIDI (Trumpet provisional)
-    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 58 - sin uso en esta MIDI (square provisional)
+    voice_keysplit voicegroup207, KeySplitTable29	@ Programa 57 - sin uso en esta MIDI (Trumpet provisional)    
+	voice_keysplit voicegroup221, KeySplitTable31	@ Programa 58 - tuba uso en champion (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 59 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup223, KeySplitTable9	@ Programa 60 - French Horn
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 61 - sin uso en esta MIDI (square provisional)
@@ -79,8 +79,8 @@ voicegroup300:: @ MUS_BW_VS_WILD and Trainer- Voicegroup
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 69 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 70 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 71 - sin uso en esta MIDI (square provisional)
-    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 72 - sin uso en esta MIDI (square provisional)
-    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 73 - sin uso en esta MIDI (square provisional)
+    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 72 - sin uso en esta MIDI (square provisional)    
+	voice_keysplit voicegroup226, KeySplitTable33	@ Programa 73 - flute uso en ss gym
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 74 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 75 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 76 - sin uso en esta MIDI (square provisional)
