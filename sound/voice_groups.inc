@@ -269,6 +269,7 @@
 .include "sound/voicegroups/voicegroup267.inc"
 .include "sound/voicegroups/voicegroup268.inc"
 .include "sound/voicegroups/voicegroup269.inc"
+.include "sound/voicegroups/voicegroup300.inc"
 .include "sound/voicegroups/voicegroup270.inc"
 .include "sound/voicegroups/voicegroup271.inc"
 .include "sound/voicegroups/voicegroup272.inc"
