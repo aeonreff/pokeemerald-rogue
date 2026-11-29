@@ -761,6 +761,10 @@ gSongTable::
 	song mus_bw_vs_gym_leader, 0, 0
 	song mus_bw_vs_elite_four, 0, 0
 	song mus_bw_vs_champion, 0, 0
+	song mus_xy_vs_rival, 0, 0
+	song mus_xy_vs_gym_leader, 0, 0
+	song mus_xy_vs_elite_four, 0, 0
+	song mus_xy_vs_champion, 0, 0
 
 	.align 2
 dummy_song_header:
