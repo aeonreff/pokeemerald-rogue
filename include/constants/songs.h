@@ -703,7 +703,17 @@
 #define MUS_MOVE_DELETED_SLOW           (MUS_EXTRA_START + 1)
 #define MUS_DEBUG_TEST                  (MUS_EXTRA_START + 2)
 
-#define END_MUS                     MUS_DEBUG_TEST
+// Pokémon Black & White Music
+#define MUS_BW_START                    MUS_DEBUG_TEST
+
+#define MUS_BW_VS_WILD                  (MUS_BW_START + 1)
+#define MUS_BW_VS_TRAINER               (MUS_BW_START + 2)
+#define MUS_BW_VS_RIVAL                 (MUS_BW_START + 3)
+#define MUS_BW_VS_GYM_LEADER            (MUS_BW_START + 4)
+#define MUS_BW_VS_ELITE_FOUR            (MUS_BW_START + 5)
+#define MUS_BW_VS_CHAMPION              (MUS_BW_START + 6)
+
+#define END_MUS                         MUS_BW_VS_CHAMPION
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
