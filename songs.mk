@@ -806,6 +806,18 @@ $(MID_SUBDIR)/mus_bw_vs_elite_four.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_bw_vs_champion.s: %.s: %.mid
 	$(MID) $< $@ -E -R0 -G300 -V113 -P1
+
+$(MID_SUBDIR)/mus_xy_vs_rival.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V100
+
+$(MID_SUBDIR)/mus_xy_vs_gym_leader.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V100
+
+$(MID_SUBDIR)/mus_xy_vs_elite_four.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V100
+
+$(MID_SUBDIR)/mus_xy_vs_champion.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V113 -P1
 	
 $(MID_SUBDIR)/mus_hg_vs_wild.s: %.s: %.mid
 	$(MID) $< $@ -E -R0 -G229 -V095 -P1
