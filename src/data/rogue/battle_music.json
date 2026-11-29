@@ -163,6 +163,7 @@
 
         "unova_boss":
         {
+            "encounter": "MUS_DP_ENCOUNTER_INTENSE",
             "battle": "MUS_BW_VS_GYM_LEADER",
             "victory": "MUS_VICTORY_GYM_LEADER",
             "conditional_redirects":
@@ -183,16 +184,19 @@
         },
         "unova_elite":
         {
+            "encounter": "MUS_RG_ENCOUNTER_GYM_LEADER",
             "battle": "MUS_BW_VS_ELITE_FOUR",
             "victory": "MUS_VICTORY_LEAGUE"
         },
         "unova_champion":
         {
+            "encounter": "MUS_ENCOUNTER_CHAMPION",
             "battle": "MUS_BW_VS_CHAMPION",
             "victory": "MUS_VICTORY_LEAGUE"
         },
         "unova_rival":
         {
+            "encounter": "MUS_DP_ENCOUNTER_ACE_TRAINER",
             "battle": "MUS_BW_VS_RIVAL",
             "victory": "MUS_VICTORY_TRAINER"
         },
