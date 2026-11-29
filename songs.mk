@@ -789,6 +789,24 @@ $(MID_SUBDIR)/ph_trap_held.s: %.s: %.mid
 $(MID_SUBDIR)/ph_trap_solo.s: %.s: %.mid
 	$(MID) $< $@ -E -G130 -P4
 	
+$(MID_SUBDIR)/mus_bw_vs_wild.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V100
+
+$(MID_SUBDIR)/mus_bw_vs_trainer.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V100
+
+$(MID_SUBDIR)/mus_bw_vs_rival.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V100
+
+$(MID_SUBDIR)/mus_bw_vs_gym_leader.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V100
+
+$(MID_SUBDIR)/mus_bw_vs_elite_four.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V100
+
+$(MID_SUBDIR)/mus_bw_vs_champion.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G300 -V113 -P1
+	
 $(MID_SUBDIR)/mus_hg_vs_wild.s: %.s: %.mid
 	$(MID) $< $@ -E -R0 -G229 -V095 -P1
 
@@ -814,7 +832,7 @@ $(MID_SUBDIR)/mus_hg_victory_frontier_brain.s: %.s: %.mid
 	$(MID) $< $@ -E -R0 -G229 -V097
 
 $(MID_SUBDIR)/mus_hg_vs_rival.s: %.s: %.mid
-	$(MID) $< $@ -E -R0 -G300 -V084
+	$(MID) $< $@ -E -R0 -G229 -V084
 
 $(MID_SUBDIR)/mus_hg_vs_rocket.s: %.s: %.mid
 	$(MID) $< $@ -E -R0 -G229 -V102
