@@ -1,5 +1,5 @@
 .align 2
-voicegroup301:: @ MUS_BW_VS_WILD - Voicegroup
+voicegroup300:: @ MUS_BW_VS_WILD - Voicegroup
 @ 128 entradas: programas MIDI 0-127.
 @ Los programas no usados quedan con square provisional.
 @ Programa 0 se asigna al kit de percusion porque la MIDI usa canal 10 con programa 0.
