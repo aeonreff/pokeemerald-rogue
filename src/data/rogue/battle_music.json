@@ -245,7 +245,7 @@
             "conditional_redirects":
             [
                 {
-                    "music_player": "hoenn_boss"
+                    "music_player": "kalos_boss"
                 }
             ]
         },
@@ -254,7 +254,7 @@
             "conditional_redirects":
             [
                 {
-                    "music_player": "sinnoh_boss"
+                    "music_player": "unova_boss"
                 }
             ]
         },
