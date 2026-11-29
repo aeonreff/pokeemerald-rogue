@@ -163,13 +163,40 @@
 
         "unova_boss":
         {
+            "battle": "MUS_BW_VS_GYM_LEADER",
+            "victory": "MUS_VICTORY_GYM_LEADER",
             "conditional_redirects":
             [
                 {
-                    "music_player": "kanto_boss"
+                    "trainer_class": "RIVAL",
+                    "music_player": "unova_rival"
+                },
+                {
+                    "trainer_class": "ELITE_FOUR",
+                    "music_player": "unova_elite"
+                },
+                {
+                    "trainer_class": "CHAMPION",
+                    "music_player": "unova_champion"
                 }
             ]
         },
+        "unova_elite":
+        {
+            "battle": "MUS_BW_VS_ELITE_FOUR",
+            "victory": "MUS_VICTORY_LEAGUE"
+        },
+        "unova_champion":
+        {
+            "battle": "MUS_BW_VS_CHAMPION",
+            "victory": "MUS_VICTORY_LEAGUE"
+        },
+        "unova_rival":
+        {
+            "battle": "MUS_BW_VS_RIVAL",
+            "victory": "MUS_VICTORY_TRAINER"
+        },
+        
         "kalos_boss":
         {
             "conditional_redirects":
