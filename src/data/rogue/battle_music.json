@@ -204,7 +204,7 @@
         "kalos_boss":
         {
             "encounter": "MUS_DP_ENCOUNTER_INTENSE",
-            "battle": "MUS_XY_VS_RIVAL",
+            "battle": "MUS_XY_VS_GYM_LEADER",
             "victory": "MUS_VICTORY_GYM_LEADER",
             "conditional_redirects":
             [
