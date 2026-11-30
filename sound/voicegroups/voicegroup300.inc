@@ -47,7 +47,7 @@ voicegroup300:: @ MUS_BW_VS_WILD and Trainer y demas- Voicegroup
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 37 - sin uso en esta MIDI (square provisional)
     voice_directsound 60, 0, DirectSoundWaveData_dp_synbass1_c2_16, 255, 64, 255, 197	@ Programa 38 - Synth Bass 1
     voice_directsound 60, 0, DirectSoundWaveData_dp_synbass1_c2_16, 255, 64, 255, 197	@ Programa 39 - Synth Bass 1
-    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 40 - sin uso en esta MIDI (square provisional)
+    voice_directsound 60, 0, DirectSoundWaveData_dp_synbass2_c1_16, 255, 0, 255, 220	@ Programa 40 - Synth Bass 2
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 41 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 42 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 43 - sin uso en esta MIDI (square provisional)
