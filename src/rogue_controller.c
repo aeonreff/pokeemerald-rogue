@@ -823,6 +823,11 @@ static u16 ModifyBattleSongByMap(u16 songNum, u32 mapFlags)
             return MUS_DP_VS_WILD;
         break;
 
+    // 50% de probabilidad de reproducir la música de Black & White
+    if(Random() & 1)
+        return MUS_BW_VS_WILD;
+    break;
+
     case MUS_VICTORY_WILD:
         if(mapFlags & ROUTE_FLAG_KANTO)
             return MUS_RG_VICTORY_WILD;
@@ -844,6 +849,11 @@ static u16 ModifyBattleSongByMap(u16 songNum, u32 mapFlags)
         else if(mapFlags & ROUTE_FLAG_SINNOH)
             return MUS_DP_VS_TRAINER;
         break;
+
+    // 50% de probabilidad de reproducir la música de Black & White
+    if(Random() & 1)
+        return MUS_BW_VS_TRAINER;
+    break;
 
     case MUS_VICTORY_TRAINER:
         if(mapFlags & ROUTE_FLAG_KANTO)
