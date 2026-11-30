@@ -716,14 +716,14 @@
 // Pokémon X & Y Music
 #define MUS_XY_START                    MUS_BW_VS_CHAMPION
 
-#define MUS_XY_VS_RIVAL                 (MUS_XY_START + 1)
-#define MUS_XY_VS_GYM_LEADER            (MUS_XY_START + 2)
-#define MUS_XY_VS_ELITE_FOUR            (MUS_XY_START + 3)
-#define MUS_XY_VS_CHAMPION              (MUS_XY_START + 4)
-#define MUS_XY_VS_TRAINER               (MUS_XY_START + 5)
-#define MUS_XY_VS_WILD                  (MUS_XY_START + 6)
+#define MUS_XY_VS_WILD                  (MUS_XY_START + 1)
+#define MUS_XY_VS_TRAINER               (MUS_XY_START + 2)
+#define MUS_XY_VS_RIVAL                 (MUS_XY_START + 3)
+#define MUS_XY_VS_GYM_LEADER            (MUS_XY_START + 4)
+#define MUS_XY_VS_ELITE_FOUR            (MUS_XY_START + 5)
+#define MUS_XY_VS_CHAMPION              (MUS_XY_START + 6)
 
-#define END_MUS                         MUS_XY_VS_WILD
+#define END_MUS                         MUS_XY_VS_CHAMPION
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
