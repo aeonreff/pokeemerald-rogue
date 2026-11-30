@@ -812,20 +812,24 @@ static u16 ModifyBattleSongByMap(u16 songNum, u32 mapFlags)
 {
     switch (songNum)
     {
+    // 25% de probabilidad de reproducir la música de Black & White o de XY
     case MUS_VS_WILD:
-        if(mapFlags & ROUTE_FLAG_KANTO)
-            return MUS_RG_VS_WILD;
-
-        else if(mapFlags & ROUTE_FLAG_JOHTO)
-            return MUS_HG_VS_WILD;
-
-        else if(mapFlags & ROUTE_FLAG_SINNOH)
-            return MUS_DP_VS_WILD;
-        break;
-
-    // 50% de probabilidad de reproducir la música de Black & White
-    if(Random() & 1)
+    switch (Random() % 4)
+    {
+    case 0:
         return MUS_BW_VS_WILD;
+    case 1:
+        return MUS_XY_VS_WILD;
+    default:
+        break;
+    }
+
+    if(mapFlags & ROUTE_FLAG_KANTO)
+        return MUS_RG_VS_WILD;
+    else if(mapFlags & ROUTE_FLAG_JOHTO)
+        return MUS_HG_VS_WILD;
+    else if(mapFlags & ROUTE_FLAG_SINNOH)
+        return MUS_DP_VS_WILD;
     break;
 
     case MUS_VICTORY_WILD:
@@ -840,19 +844,22 @@ static u16 ModifyBattleSongByMap(u16 songNum, u32 mapFlags)
         break;
 
     case MUS_VS_TRAINER:
-        if(mapFlags & ROUTE_FLAG_KANTO)
-            return MUS_RG_VS_TRAINER;
-
-        else if(mapFlags & ROUTE_FLAG_JOHTO)
-            return MUS_HG_VS_TRAINER;
-
-        else if(mapFlags & ROUTE_FLAG_SINNOH)
-            return MUS_DP_VS_TRAINER;
-        break;
-
-    // 50% de probabilidad de reproducir la música de Black & White
-    if(Random() & 1)
+    switch (Random() % 4)
+    {
+    case 0:
         return MUS_BW_VS_TRAINER;
+    case 1:
+        return MUS_XY_VS_TRAINER;
+    default:
+        break;
+    }
+
+    if(mapFlags & ROUTE_FLAG_KANTO)
+        return MUS_RG_VS_TRAINER;
+    else if(mapFlags & ROUTE_FLAG_JOHTO)
+        return MUS_HG_VS_TRAINER;
+    else if(mapFlags & ROUTE_FLAG_SINNOH)
+        return MUS_DP_VS_TRAINER;
     break;
 
     case MUS_VICTORY_TRAINER:
