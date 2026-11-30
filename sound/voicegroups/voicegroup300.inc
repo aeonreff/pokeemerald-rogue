@@ -24,8 +24,8 @@ voicegroup300:: @ MUS_BW_VS_WILD and Trainer y demas- Voicegroup
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 14 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 15 - sin uso en esta MIDI (square provisional)    
 	voice_keysplit voicegroup244, KeySplitTable40	@ Programa 16 - drawbar organ - uso en e4 (square provisional)
-    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 17 - sin uso en esta MIDI (square provisional)
-    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 18 - sin uso en esta MIDI (square provisional)
+    voice_keysplit voicegroup207, KeySplitTable18	@ Programa 17 - sin uso en esta MIDI (square provisional)   
+	voice_keysplit voicegroup244, KeySplitTable40	@ Programa 18 - drawbar organ ( provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 19 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 20 - sin uso en esta MIDI (square provisional)
     voice_keysplit voicegroup207, KeySplitTable18	@ Programa 21 - Accordion rival
